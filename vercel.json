@@ -1,6 +1,6 @@
 {
   "redirects": [
-    { "source": "/:path*", "has": [{ "type": "host", "value": "www.appointsuite.tech" }], "destination": "https://appointsuite.tech/:path*", "permanent": true },
+    { "source": "/(.*)", "has": [{ "type": "host", "value": "www.appointsuite.tech" }], "destination": "https://appointsuite.tech/$1", "permanent": true },
     { "source": "/about.html", "destination": "/en/#gl", "permanent": true },
     { "source": "/services.html", "destination": "/en/#funciones", "permanent": true },
     { "source": "/contact.html", "destination": "/en/#contacto", "permanent": true },
